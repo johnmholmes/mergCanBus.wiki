@@ -4,6 +4,8 @@ Welcome to the mergCanBus wiki
 
 I am just starting to investigate this library supplied. I have started with the example servo/merg_servo. I have previously shown a different library that works well as producer and consumer for inputs, and LED outputs.
 
+### 6 in 6 out testing
+
 Videos available are.
  
 module introduction
