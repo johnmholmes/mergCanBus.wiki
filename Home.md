@@ -6,6 +6,9 @@ I am just starting to investigate this library supplied. I have started with the
 
 ### 6 in 6 out testing
 
+examples can be found in this GitHub repository.
+https://github.com/johnmholmes/CANmINnOUT
+
 Videos available are.
  
 module introduction
